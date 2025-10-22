@@ -1,0 +1,148 @@
+{
+	"info": {
+		"_postman_id": "b201c733-bf6e-4df7-be13-b6504945ca3d",
+		"name": "tugas1_nicholas",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49295007",
+		"_collection_link": "https://nic778899-7207046.postman.co/workspace/Nic's-Workspace~4a8e07c2-ba74-4b30-8cec-a48fe0d9c031/collection/49295007-b201c733-bf6e-4df7-be13-b6504945ca3d?action=share&source=collection_link&creator=49295007"
+	},
+	"item": [
+		{
+			"name": "listFAQ",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/FAQ",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"FAQ"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "createFAQ",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"pertanyaan\" : \"Apa perbedaan antara shallow copy dan deep copy pada objek JavaScript?\", \r\n    \"jawaban\" : \"Shallow copy menyalin referensi objek, bukan isi sebenarnya.Deep copy menyalin seluruh struktur data secara mandiri.\"\r\n}\r\n\r\n\r\n\r\n\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/FAQ",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"FAQ"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "updateFAQ",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"pertanyaan\" : \"Apakah JavaScript hanya bisa digunakan di browser?\", \r\n    \"jawaban\" : \"Tidak. Selain di browser, JavaScript juga bisa dijalankan di server menggunakan Node.js, di aplikasi desktop (Electron).\"\r\n}\r\n\r\n\r\n\r\n\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/FAQ/68f915e654ebbdabb4b664f1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"FAQ",
+						"68f915e654ebbdabb4b664f1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "deleteFAQ",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:3000/api/FAQ/68f915c554ebbdabb4b664ef",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"FAQ",
+						"68f915c554ebbdabb4b664ef"
+					],
+					"query": [
+						{
+							"key": "",
+							"value": "",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
